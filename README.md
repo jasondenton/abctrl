@@ -20,5 +20,7 @@ ABctrl makes no attempt to merge or reconcile contacts. When it "pushes" contact
 Install with brew.
 
 `brew tap jasondenton/denton-tap`
+
 `brew trust jasondenton/denton-tap`
+
 `brew install abctrl`
