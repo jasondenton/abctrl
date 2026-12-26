@@ -15,3 +15,10 @@ ABctrl lets you take back control of your local address book and iCloud contacts
 
 ## A Warning
 ABctrl makes no attempt to merge or reconcile contacts. When it "pushes" contacts to either the local store or iCloud, it first deletes everything that is already there. A failed push will likely leave you with no contacts.
+
+## Installing
+Install with brew.
+
+brew tap jasondenton/denton-tap
+brew trust jasondenton/denton-tap
+brew install abctrl
